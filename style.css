@@ -1,0 +1,55 @@
+body{
+    margin: 0px;
+    height:100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #e0e5ec;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.neumorphic{
+    background-color: #e0e5ec;
+    border-radius: 20px;
+    box-shadow: 7px 7px 10px #8bb3ee, -7px -7px 10px #71cef3;
+}
+.neumorphic-inset{
+    background-color: #e0e5ec;
+    border-radius: 20px;
+    box-shadow: inset 10px 10px 20px #b0cbf3, inset -10px -10px 20px #ffffff;
+}
+.neumorphic-card{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+    width: 300px;
+    text-align: center;
+}
+h1{
+    color: #5c6675;
+    margin-bottom: 20px;
+}
+.neumorphic-input{
+    padding: 15px;
+    width: 80%;
+    font-size: 16px;
+    color: #135ac4;
+    border: none;
+    outline: none;
+    margin-bottom: 20px;
+}
+.neumorphic-input::placeholder{
+    color: #a3b1c6;
+}
+.neumorphic-button{
+    padding: 15px 30px;
+    font-size: 16px;
+    border: none;
+    color: #75808f;
+    cursor: pointer;
+    transition: all 1s ease;
+}
+.neumorphic-button:active{
+    box-shadow: inset 5px 5px 10px #a3b1c6, inset -5px -5px 10px #ffffff;
+}
